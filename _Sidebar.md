@@ -1,6 +1,4 @@
-**Wildpants**
+### Wildpants
+**For Developers**  
 [Ruleset API](Ruleset-API)  
-[Custom Events](Custom-Events)  
-
-[Install](Installing-Neovim)  
-[Docs](http://neovim.io/doc/)
+[Custom Events](Custom-Events)
