@@ -27,7 +27,14 @@ Work in progress
 ````
 
 #### `Addon.Rules:Iterate()`
-Returns an iterator over all registered rules. In our example case, this would include both _My Ruleset_ and _My Subset_.
+Returns an iterator over all registered rules. In our example case, this would include both _My Ruleset_ and _My Subset_.   
+Usage example:
+
+````
+for id, rule in Addon.Rules:Iterate() do
+   print(rule.name .. ' is registered!')
+end
+````
 
 #### `Addon.Rules:IterateParents()`
-Returns an iterator over all registered rules at the top level of the hierarchy. In our example case, this would include only _My Ruleset_. 
+Similar to the previous method. Returns an iterator over all registered rules at the top level of the hierarchy. In our example case, this would only include _My Ruleset_. 
