@@ -1,6 +1,13 @@
 Temporary. Explanation goes here.
 
 ## Global Events
+Name | Description
+------------ | ------------
+BAG_UPDATE_SIZE (_bagID_) | Size of a bag has changed
+BAG_UPDATE_CONTENT (_bagID_) | Items in a bag have changed
+BANK_OPENED | Bank was opened and all of other loading events have finished
+
+
 Name | Sent by | Used by | Description
 ------------ | ------------- | ------------- | ------------
 UPDATE_ALL | Options | All components | Update frames and every UI component
