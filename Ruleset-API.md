@@ -31,7 +31,7 @@ Addon.Rules:New('unknownrule/subset', 'My Subset', 'single_banana.tga', function
 end)
 ````
 
-While this API supports unlimited levels of hierarchization, _Bagnon_ and _Combuctor_ will only display the first two levels. Thus, registering any rule beyond that level will have no visible effect.
+:warning: While this API supports unlimited levels of hierarchization, _Bagnon_ and _Combuctor_ will only display the first two levels. Thus, registering any rule beyond that level will have no visible effect.
 
 ## Accessing Rulesets
 #### `Addon.Rules:Get(id)`
