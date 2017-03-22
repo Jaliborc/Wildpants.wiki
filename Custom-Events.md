@@ -16,5 +16,5 @@ PLAYER_CHANGED | _playerDropdown_ | Multiple components | The player to be displ
 BAG_FRAME_TOGGLED | _bagToggle_ | _bagFrame_, _frame_ | The _bagFrame_ has been toggled on/off
 FILTERS_CHANGED | Filtering components | _itemFrame_ | The item filtering parameters have been changed
 ITEM_FRAME_RESIZED | _itemFrame_ | _frame_ | The _itemFrame_ dimentions have changed
-BAG_TOGGLED (_bagSlot_) | _bag_ | _itemFrame_ | The items in the given bag slot have been toggled
-FOCUS_BAG (_bagSlot_) | _bag_ | _item_ | The items in the given bag slot should be highlighted
+BAG_TOGGLED (_bagID_) | _bag_ | _itemFrame_ | The items in the given bag slot have been toggled
+FOCUS_BAG (_bagID_) | _bag_ | _item_ | The items in the given bag slot should be highlighted
