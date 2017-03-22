@@ -1,25 +1,56 @@
-Work in progress
+_Bagnon_ and _Combuctor_ allow you to create custom rulesets.
+
+As rulesets are managed through a shared API in _Wildpants_, registering a rule in one addon is exactly the same as on the other. You can even make a plugin that supports both addons, if you just check first which one is being used:
+
+````
+  local Addon = Bagnon or Combuctor
+````
+
+In the remainder of the page, consider `Addon` to correspond to either one.
 
 ## Registering Rulesets
 #### `Addon.Rules:New(id, name, icon, func)`
+Registers a new ruleset with the given `id`. If `id` is already registered, this will update the registered rule with the new parameters provided. Errors if `id` is not a string.
 
+````
+Addon.Rules:New('myrule', 'My Ruleset', 'bananas.tga', function(itemID, stack, slotType)
+  return itemID == bananaID
+end)
+````
+
+Rulesets can also be hierarchized into subsets. This is done through the rule `id` in a similar fashion to web URLs. However, to register a subset, the parent subset must already be registered:
+````
+-- works
+Addon.Rules:New('myrule/subset', 'My Subset', 'single_banana.tga', function(itemID, stack, slotType)
+  return itemID == bananaID and stack == 1
+end)
+
+-- will error
+Addon.Rules:New('unknownrule/subset', 'My Subset', 'single_banana.tga', function(itemID, stack, slotType)
+  return itemID == bananaID and stack == 1
+end)
+````
+
+While this API supports unlimited levels of hierarchization, _Bagnon_ and _Combuctor_ will only display the first two levels. Thus, registering any rule beyond that level will have no visible effect.
 
 ## Accessing Rulesets
 #### `Addon.Rules:Get(id)`
+Returns a data structure with all the information pertaining the requested ruleset and its subsets.  
+If the ruleset is not registered, return nil.
 
-
+In our example case, requesting `myrule` would return:
 ````
 {
   id = 'myrule',
   name = 'My Ruleset',
-  icon = 'banana.tga',
-  func = 
+  icon = 'bananas.tga',
+  func = @firstFunction
   children = {
      {
         id = 'myrule/subset',
         name = 'My Subset',
-        icon = 'apple.tga',
-        func = ,
+        icon = 'single_banana.tga',
+        func = @secondFunction,
         children = {}
      }
   }
