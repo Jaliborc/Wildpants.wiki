@@ -13,21 +13,21 @@ In the remainder of the page, consider `Addon` to correspond to either one.
 Registers a new ruleset with the given `id`. If `id` is already registered, this will update the registered rule with the new parameters provided. Errors if `id` is not a string.
 
 ````
-Addon.Rules:New('myrule', 'My Ruleset', 'bananas.tga', function(itemID, stack, slotType)
-  return itemID == bananaID
+Addon.Rules:New('myrule', 'My Ruleset', 'bananas.tga', function(player, bag, slot, bagLink, itemLink, count)
+  return itemLink == bananaLink
 end)
 ````
 
 Rulesets can also be hierarchized into subsets. This is done through the rule `id` in a similar fashion to web URLs. However, to register a subset, the parent subset must already be registered:
 ````
 -- works
-Addon.Rules:New('myrule/subset', 'My Subset', 'single_banana.tga', function(itemID, stack, slotType)
-  return itemID == bananaID and stack == 1
+Addon.Rules:New('myrule/subset', 'My Subset', 'single_banana.tga', function(player, bag, slot, bagLink, itemLink, count)
+  return itemLink == bananaLink and count == 1
 end)
 
 -- will error
-Addon.Rules:New('unknownrule/subset', 'My Subset', 'single_banana.tga', function(itemID, stack, slotType)
-  return itemID == bananaID and stack == 1
+Addon.Rules:New('unknownrule/subset', 'My Subset', 'single_banana.tga', function(player, bag, slot, bagLink, itemLink, count)
+  return slot == 2 and count > 1
 end)
 ````
 
