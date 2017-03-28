@@ -14,8 +14,9 @@ The following events affect all Wildpants frames. They are used by frames to com
 Name | Sent by | Used by | Description
 ------------ | ------------- | ------------- | ------------
 UPDATE_ALL | Configuration menus | All components | Refresh every UI component
-FLASH_FIND (_itemID_) | _item_ | _item_ | Flash every item with the given _itemID_
-SEARCH_CHANGED | Search boxes | _item_ | The global text search query has been changed
+FLASH_ITEM (_itemID_) | _item_ | _item_ | Flash every item with the given _itemID_
+SEARCH_CHANGED | Search boxes | _item_ | Fired when the global search query has been changed
+RULES_LOADED | Ruleset API | _ruleFilter_ | Fired after one or more rulesets are registered or updated
 
 :bulb: `UPDATE_ALL` can be fired by calling `Addon:UpdateFrames()`
 
