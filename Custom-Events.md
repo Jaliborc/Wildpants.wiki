@@ -23,14 +23,14 @@ FLASH_ITEM (_itemID_) | _item_ | _item_ | Flash every item with the given _itemI
 ## Frame Events
 Name | Sent by | Used by | Description
 ------------ | ------------- | ------------- | ------------
-BAG_FRAME_TOGGLED | _bagToggle_ | _bagFrame_, _frame_ | The _bagFrame_ visibility has been toggled
-ITEM_FRAME_RESIZED | _itemFrame_ | _frame_ | The _itemFrame_ dimentions have changed
-FOCUS_BAG (_bagID_) | _bag_ | _item_ | The items in the given bag slot should be highlighted. _bagID_ is ´nil´ if none should
 PLAYER_CHANGED | _playerDropdown_ | Multiple components | The player to be displayed has been changed
 FILTERS_CHANGED | Multiple components | _itemFrame_ | Parameters dictating which items should be shown (bags, quality, rule, subrule) have changed
-QUALITY_CHANGED | _qualityFilter_ | _qualityButton_ | The item qualities selected have changed
+QUALITY_CHANGED | _qualityButton_ | _qualityButton_ | The item qualities selected have changed
 RULE_CHANGED (_ruleID_) | _sideTab_ | _sideTab_, _bottomFilter_ | The rule selected has changed
 SUBRULE_CHANGED (_ruleID_) | _bottomTab_ | _bottomTab_ | The subrule selected has changed
 BAG_TOGGLED (_bagID_) | _bag_ | | A bag visibility has been toggled
+BAG_FRAME_TOGGLED | _bagToggle_ | _bagFrame_, _frame_ | The _bagFrame_ visibility has been toggled
+FOCUS_BAG (_bagID_) | _bag_ | _item_ | The items in the given bag slot should be highlighted. _bagID_ is ´nil´ if none should
+ITEM_FRAME_RESIZED | _itemFrame_ | _frame_ | The _itemFrame_ dimentions have changed
 
 :bulb: `FILTERS_CHANGED` is a generalization of the `QUALITY_CHANGED`, `RULE_CHANGED`, `SUBRULE_CHANGED` and `BAG_TOGGLED` events. If you fire any of these events, you should also fire `FILTERS_CHANGED`.
