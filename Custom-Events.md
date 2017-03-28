@@ -1,5 +1,11 @@
 To allow for _Wildpants_ to be used by two very different user interfaces (_Bagnon_ and _Combuctor_), different features and UI components tend to be agnostic to each other. Thus, to communicate, they broadcast messages for others to listen to. This is done using [CallbackHandler-1.0](https://www.wowace.com/projects/callbackhandler).
 
+The addon object and every UI component provide these methods:
+* `:RegisterMessage`
+* `:UnregisterMessage`
+* `:UnregisterAllMessages`
+* `:SendMessage`
+
 This page lists the events currently used in _Bagnon_ and _Combuctor_, as it can be potentially useful when making plugins. It also helps keeping me sane. For more information on the API used to register and fire the events, look at  [CallbackHandler-1.0](https://www.wowace.com/projects/callbackhandler) documentation. 
 
 ## Global Events
@@ -46,6 +52,6 @@ ITEM_FRAME_RESIZED | _itemFrame_ | _frame_ | The _itemFrame_ dimentions have cha
 
 Frame messages are implemented as a global message prefixed by the ID of the frame in question. Thus, you can still access these events in a 3rd party mod. For example:
 
-    Addon.RegisterMessage('MyAddon', 'inventoryPLAYER_CHANGED', myCallback)
+    Bagnon.RegisterMessage('MyAddon', 'inventoryPLAYER_CHANGED', myCallback)
 
-Would register a callback to be fired when a different character in the inventory frame is selected.
+Would register a callback to be fired when a different character in the Bagnon inventory frame is selected.
