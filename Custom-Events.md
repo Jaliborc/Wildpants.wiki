@@ -1,4 +1,4 @@
-Temporary. Explanation goes here.
+Temporary. Explanation will go here.
 
 ## Global Events
 Name | Description
