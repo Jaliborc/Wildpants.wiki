@@ -29,8 +29,8 @@ FOCUS_BAG (_bagID_) | _bag_ | _item_ | The items in the given bag slot should be
 PLAYER_CHANGED | _playerDropdown_ | Multiple components | The player to be displayed has been changed
 FILTERS_CHANGED | Multiple components | _itemFrame_ | Parameters dictating which items should be shown (bags, quality, rule, subrule) have changed
 QUALITY_CHANGED | _qualityFilter_ | _qualityButton_ | The item qualities selected have changed
-RULE_CHANGED | _sideTab_ | _sideTab_, _bottomFilter_ | The rule selected has changed
-SUBRULE_CHANGED | _bottomTab_ | _bottomTab_ | The subrule selected has changed
+RULE_CHANGED (_ruleID_) | _sideTab_ | _sideTab_, _bottomFilter_ | The rule selected has changed
+SUBRULE_CHANGED (_ruleID_) | _bottomTab_ | _bottomTab_ | The subrule selected has changed
+BAG_TOGGLED (_bagID_) | _bag_ | | A bag visibility has been toggled
 
-:bulb: `FILTERS_CHANGED` is a generalization of the `QUALITY_CHANGED`, `RULE_CHANGED`, `SUBRULE_CHANGED` and `BAG_TOGGLED` events.  
-:warning: If you fire any of those events, you should also fire `FILTERS_CHANGED`.
+:bulb: `FILTERS_CHANGED` is a generalization of the `QUALITY_CHANGED`, `RULE_CHANGED`, `SUBRULE_CHANGED` and `BAG_TOGGLED` events. If you fire any of these events, you should also fire `FILTERS_CHANGED`.
