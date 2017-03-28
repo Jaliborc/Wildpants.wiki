@@ -46,4 +46,4 @@ Frame messages are implemented as a global message prefixed by the ID of the fra
 
     Addon.RegisterMessage('MyAddon', 'inventoryPLAYER_CHANGED', myCallback)
 
-Would register a callback to be fired when the player in the inventory frame is changed.
+Would register a callback to be fired when a different character in the inventory frame is selected.
