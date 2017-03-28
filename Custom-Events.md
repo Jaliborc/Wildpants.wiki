@@ -1,7 +1,9 @@
-Temporary. Explanation will go here.
+To allow for _Wildpants_ to be used by two very different user interfaces (_Bagnon_ and _Combuctor_), different features and UI components tend to be agnostic to each other. Thus, to communicate, they broadcast messages for others to listen to. This is done using [CallbackHandler-1.0](https://www.wowace.com/projects/callbackhandler).
+
+This page lists the events currently used in _Bagnon_ and _Combuctor_, as it can be potentially useful when making plugins. It also helps keeping me sane. For more information on the API used to register and fire the events, look at  [CallbackHandler-1.0](https://www.wowace.com/projects/callbackhandler) documentation. 
 
 ## Global Events
-Some of the Blizzard inventory server events are not very informative. Thus, making a performant inventory related addons is not as simple as one might expect. Wildpants simplifies this process. It builds upon the server events to implement additional more informative ones:
+Some of the Blizzard inventory server events are not very informative. Thus, making a performant inventory related addons is not as simple as one might expect. _Wildpants_ simplifies this process. It builds upon the server events to implement additional more informative ones:
 
 Name | Description
 ------------ | ------------
@@ -21,10 +23,10 @@ FLASH_ITEM (_itemID_) | _item_ | _item_ | Flash every item with the given _itemI
 :bulb: `UPDATE_ALL` can be fired by calling `Addon:UpdateFrames()`
 
 ## Frame Events
-UI elements can also send messages only to be received by elements in the same frame. These typically involve reacting to user interaction in a frame which has no effect on other frames. To allow for this behaviour, all UI elements provide these additional methods:
-* `element:RegisterFrameMessage`
-* `element:UnregisterFrameMessage`
-* `element:SendFrameMessage`
+UI components can also send messages only to be received by components in the same frame. These typically involve reacting to user interaction in a frame which has no effect on other frames. To allow for this behaviour, all UI elements provide these additional methods:
+* `component:RegisterFrameMessage`
+* `component:UnregisterFrameMessage`
+* `component:SendFrameMessage`
 
 Current frame events are as follows:
 
