@@ -21,6 +21,13 @@ FLASH_ITEM (_itemID_) | _item_ | _item_ | Flash every item with the given _itemI
 :bulb: `UPDATE_ALL` can be fired by calling `Addon:UpdateFrames()`
 
 ## Frame Events
+UI elements can also send messages only to be received by elements in the same frame. These typically involve reacting to user interaction in a frame which has no effect on other frames. To allow for this behaviour, all UI elements provide these additional methods:
+* `element:RegisterFrameMessage`
+* `element:UnregisterFrameMessage`
+* `element:SendFrameMessage`
+
+Current frame events are as follows:
+
 Name | Sent by | Used by | Description
 ------------ | ------------- | ------------- | ------------
 PLAYER_CHANGED | _playerDropdown_ | Multiple components | The player to be displayed has been changed
@@ -34,3 +41,9 @@ FOCUS_BAG (_bagID_) | _bag_ | _item_ | The items in the given bag slot should be
 ITEM_FRAME_RESIZED | _itemFrame_ | _frame_ | The _itemFrame_ dimentions have changed
 
 :bulb: `FILTERS_CHANGED` is a generalization of the `QUALITY_CHANGED`, `RULE_CHANGED`, `SUBRULE_CHANGED` and `BAG_TOGGLED` events. If you fire any of these events, you should also fire `FILTERS_CHANGED`.
+
+Frame messages are implemented as a global message prefixed by the ID of the frame in question. Thus, you can still access these events in a 3rd party mod. For example:
+
+    Addon.RegisterMessage('MyAddon', 'inventoryPLAYER_CHANGED', myCallback)
+
+Would register a callback to be fired when the player in the inventory frame is changed.
