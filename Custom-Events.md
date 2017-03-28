@@ -1,16 +1,19 @@
 Temporary. Explanation will go here.
 
 ## Global Events
+Some of the Blizzard inventory server events are not very informative. Thus, making a performant inventory related addons is not as simple as one might expect. Wildpants simplifies this process. It builds upon the server events to implement additional more informative ones:
+
 Name | Description
 ------------ | ------------
-BAG_UPDATE_SIZE (_bagID_) | Size of a bag has changed
-BAG_UPDATE_CONTENT (_bagID_) | Items in a bag have changed
-BANK_OPENED | Bank was opened and all of other loading events have finished
+BAG_UPDATE_SIZE (_bagID_) | Fired when number of slots in a bag changes
+BAG_UPDATE_CONTENT (_bagID_) | Fired when items in a bag change
+BANK_OPENED | Fired **once** when visiting the bank after all bank related loading events have finished
 
+The following events affect all Wildpants frames. They are used by frames to communicate with each other, and can be used by 3rd party addons to communicate with them as well:
 
 Name | Sent by | Used by | Description
 ------------ | ------------- | ------------- | ------------
-UPDATE_ALL | Options | All components | Update frames and every UI component
+UPDATE_ALL | Configuration menus | All components | Refresh every UI component
 FLASH_FIND (_itemID_) | _item_ | _item_ | Flash every item with the given _itemID_
 SEARCH_CHANGED | Search boxes | _item_ | The global text search query has been changed
 
