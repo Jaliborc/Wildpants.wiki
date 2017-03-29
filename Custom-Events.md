@@ -6,6 +6,10 @@ The addon object and every UI component provide these methods:
 * `:UnregisterAllMessages`
 * `:SendMessage`
 
+Thus, you can listen to an event as such:
+
+    Bagnon.RegisterMessage('MyAddon', 'UPDATE_ALL', myCallback)
+
 This page lists the events currently used in _Bagnon_ and _Combuctor_, as it can be potentially useful when making plugins. It also helps keeping me sane. For more information on the API used to register and fire the events, look at  [CallbackHandler-1.0](https://www.wowace.com/projects/callbackhandler) documentation. 
 
 ## Global Events
