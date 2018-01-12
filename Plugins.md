@@ -2,6 +2,7 @@ A wide assortment of plugins is available for _Bagnon_ or _Combuctor_. Here are 
 
 ## Bagnon
 #### Addon Support
+* [Bagnon Currencies](https://mods.curse.com/addons/wow/bagnon-currencies) - allows you to track currencies on any window
 * [Bagnon Facade](https://mods.curse.com/addons/wow/bagnon-facade) - allows you to choose between different themes
 * [Bagnon Scrap](https://mods.curse.com/addons/wow/bagnon-scrap) - marks _Scrap_ items and adds a _Scrap_ ruleset
 * [Bagnon SyLevel](https://mods.curse.com/addons/wow/bagnon_sylevel) - displays item levels on item slots
