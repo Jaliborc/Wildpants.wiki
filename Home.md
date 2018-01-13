@@ -1,8 +1,8 @@
-## For Users
 ### Do you have an issue? Please check the [FAQ](Frequently-Asked-Quentions)!
 
-Looking for additional functionality? Check our list of [known plugins](Plugins).    
-Want to master the item search engine? See the [search syntax](https://github.com/Jaliborc/LibItemSearch-1.2/wiki/Search-Syntax).
+Welcome to the _Bagnon_ and _Combuctor_ wiki! These pages can help new and old users alike, and everyone is welcome to edit and improve upon these contents.
+* Looking for additional functionality? Check our list of [known plugins](Plugins).    
+* Want to master the item search engine? See the [search syntax](https://github.com/Jaliborc/LibItemSearch-1.2/wiki/Search-Syntax).
 
 ## For Developers
 Wildpants provides a rich API for developing plugins or addons that interact with _Bagnon_ or _Combuctor_:
