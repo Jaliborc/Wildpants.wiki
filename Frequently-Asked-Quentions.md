@@ -1,7 +1,7 @@
 Before submitting an issue, please make sure your problem cannot be solved by one of these steps.
 
 ## General
-### How do I hide/show the reagent bank?
+### **How do I hide/show the reagent bank?**
 > Click on the reagent bank slot icon. You can do the same with any other slot.
 
 ### How do I sort items to the bottom of the window?
