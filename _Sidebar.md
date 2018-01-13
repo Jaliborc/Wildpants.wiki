@@ -1,6 +1,8 @@
 # Wildpants :jeans:
 **For Users**  
-[Existing Plugins](Plugins)
+[FAQ](Frequently-Asked-Quentions)  
+[Existing Plugins](Plugins)  
+[Search Syntax](https://github.com/Jaliborc/LibItemSearch-1.2/wiki/Search-Syntax)
 
 **For Developers**  
 [Ruleset API](Ruleset-API)  
