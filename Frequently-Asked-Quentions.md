@@ -1,3 +1,5 @@
+Before submitting an issue, please make sure your problem cannot be solved by one of these steps.
+
 ## General
 ### How do I hide/show the reagent bank?
 > Click on the reagent bank slot icon. You can do the same with any other slot.
