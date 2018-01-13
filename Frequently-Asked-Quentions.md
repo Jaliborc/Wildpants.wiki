@@ -1,4 +1,4 @@
-# General
+## General
 ### How do I hide/show the reagent bank?
 > Click on the reagent bank slot icon. You can do the same with any other slot.
 
@@ -40,7 +40,7 @@
 > * **Short answer:** _Forever_ has been replaced by BagBrother, while _Tooltips_ has been included in the addon itself.
 > * **Long answer:** Relax. No one has taken your precious features. Now Bagnon comes with BagBrother, a caching system shared with Combuctor, and supports other caching systems, such as [Armory](http://www.curse.com/addons/wow/armory) and [BagSync](http://www.curse.com/addons/wow/bagsync). A new option to enable the tooltip counts has been added to the general configuration.
 
-# Specific for Bagnon
+## Specific for Bagnon
 ### How do I display tokens?
 > * **Short answer:** Install [Bagnon Currencies](https://wow.curseforge.com/projects/bagnon-currencies)
 > * **Long answer:** In Bagnon's options menu, you need to have the option "Enable databroker frame" ticked. If that is enabled, you should see an area looking like "< >" on the lower end of the bag window, next to the money display. Those "<" are arrows on which you can click to cycle through your Broker plugins, like Bagnon Currencies.
