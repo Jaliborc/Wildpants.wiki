@@ -22,7 +22,7 @@ Rulesets can also be hierarchized into subsets. This is done through the rule `i
 ````
 -- works
 Addon.Rules:New('myrule/subset', 'My Subset', 'single_banana.tga', function(player, bag, slot, bagInfo, itemInfo)
-  return itemInfo.link == bananaLink and itemInfo.count == 1
+  return itemInfo.id == bananaID and itemInfo.count == 1
 end)
 
 -- will error
