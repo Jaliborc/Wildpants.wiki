@@ -1,16 +1,17 @@
-To allow for _Wildpants_ to be used by two very different user interfaces (_Bagnon_ and _Combuctor_), different features and UI components tend to be agnostic to each other. Thus, to communicate, they broadcast messages for others to listen to. This is done using [CallbackHandler-1.0](https://www.wowace.com/projects/callbackhandler).
+To allow for _Wildpants_ to be used by two very different user interfaces (_Bagnon_ and _Combuctor_), different features and UI components tend to be agnostic to each other. Thus, to communicate, they broadcast messages for others to listen to. This is done using [AceEvent-3.0](https://www.wowace.com/projects/ace3) and the addon name as a prefix.
 
 The addon object and every UI component provide these methods:
-* `:RegisterMessage`
-* `:UnregisterMessage`
-* `:UnregisterAllMessages`
-* `:SendMessage`
+* `:RegisterSignal`
+* `:UnregisterSignal`
+* `:UnregisterSignal`
+* `:SendSignal`
 
-Thus, you can listen to an event as such:
+Thus, you can listen to an event as either:
 
-    Bagnon.RegisterMessage('MyAddon', 'UPDATE_ALL', myCallback)
+    Bagnon.RegisterSignal('MyAddon', 'UPDATE_ALL', myCallback)
+    AceEvent.RegisterMessage('MyAddon', 'BagnonUPDATE_ALL', myCallback)
 
-This page lists the events currently used in _Bagnon_ and _Combuctor_, as it can be potentially useful when making plugins. It also helps keeping me sane. For more information on the API used to register and fire the events, look at  [CallbackHandler-1.0](https://www.wowace.com/projects/callbackhandler) documentation. 
+This page lists the events currently used in _Bagnon_ and _Combuctor_, as it can be potentially useful when making plugins. It also helps keeping me sane. For more information on the API used to register and fire the events, look at  [AceEvent-3.0](https://www.wowace.com/projects/ace3) documentation. 
 
 ## Global Events
 Some of the Blizzard inventory server events are not very informative. Thus, making a performant inventory related addons is not as simple as one might expect. _Wildpants_ simplifies this process. It builds upon the server events to implement additional more informative ones:
@@ -19,7 +20,6 @@ Name | Description
 ------------ | ------------
 BAG_UPDATE_SIZE (_bagID_) | Fired when number of slots in a bag changes
 BAG_UPDATE_CONTENT (_bagID_) | Fired when items in a bag change
-BANK_OPENED | Fired **once** when visiting the bank after all bank related loading events have finished
 
 The following events affect all Wildpants frames. They are used by frames to communicate with each other, and can be used by 3rd party addons to communicate with them as well:
 
@@ -34,9 +34,9 @@ FLASH_ITEM (_itemID_) | _item_ | _item_ | Flash every item with the given _itemI
 
 ## Frame Events
 UI components can also send messages only to be received by components in the same frame. These typically involve reacting to user interaction in a frame which has no effect on other frames. To allow for this behaviour, all UI elements provide these additional methods:
-* `component:RegisterFrameMessage`
-* `component:UnregisterFrameMessage`
-* `component:SendFrameMessage`
+* `component:RegisterFrameSignal`
+* `component:UnregisterFrameSignal`
+* `component:SendFrameSignal`
 
 Current frame events are as follows:
 
@@ -57,5 +57,6 @@ ITEM_FRAME_RESIZED | _itemFrame_ | _frame_ | The _itemFrame_ dimentions have cha
 Frame messages are implemented as a global message prefixed by the ID of the frame in question. Thus, you can still access these events in a 3rd party mod. For example:
 
     Bagnon.RegisterMessage('MyAddon', 'inventoryPLAYER_CHANGED', myCallback)
+    AceEvent.RegisterMessage('MyAddon', 'BagnoninventoryPLAYER_CHANGED', myCallback)
 
 Would register a callback to be fired when a different character in the Bagnon inventory frame is selected.
