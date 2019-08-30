@@ -2,7 +2,7 @@ Before submitting an issue, please make sure your problem cannot be solved by on
 
 ## General
 ### **The addon shows as out of date on classic servers?**
-> * **Short answer**: Yes. Ignore that and tag the _load out of date _box.
+> * **Short answer**: Yes. Ignore that and tag the _load out of date_ box.
 > * **Long answer:** Blizzard doesn't support tagging more than one server version that an addon can run on, so we have to pick just one. I pick retail, as that has more frequent patches and thus more relevant.
 
 ### **How do I hide/show the reagent bank?**
