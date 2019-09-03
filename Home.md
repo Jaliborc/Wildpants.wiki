@@ -8,3 +8,4 @@ Welcome to the _Bagnon_ and _Combuctor_ wiki! These pages can help new and old u
 Wildpants provides a rich API for developing plugins or addons that interact with _Bagnon_ or _Combuctor_:
 * [Item Ruleset API](Ruleset-API)
 * [Custom Events](Custom-Events)
+* [Sorting Items](Sorting-Items)
