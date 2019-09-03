@@ -1,0 +1,1 @@
+_Bagnon_ and _Combuctor_ can integrate item sorting addons, even when running on classic realms. Simply replace the _SortBags_ function. When loading a new frame, _Bagnon_ and _Combuctor_ check if the function has been defined, either by the client or an addon, and if so display an item sorting button.
