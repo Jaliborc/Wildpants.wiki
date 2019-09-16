@@ -7,3 +7,4 @@
 **For Developers**  
 [Ruleset API](Ruleset-API)  
 [Custom Events](Custom-Events)
+[Sorting Algorithms](Sorting Algorithms)
