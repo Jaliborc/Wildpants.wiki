@@ -1,7 +1,7 @@
 _Bagnon_ and _Combuctor_ are bundled with a generic item sorting algorithm. However, they can make use of external item sorting addons, both on retail and classic realms. There are two different methods to declare to _Wildpants_ that your mod implements an item sorting algorithm it can use. Both are described bellow.
 
 ## Global Declaration
-The simplest method is to replace the official `SortBags` and `SortBankBags` global functions, as _Wildpants_ looks for these methods before using its internal sorting algorithm. This also has the advantage that your addon does not need to be aware of Wildpant's existance.
+The simplest method is to replace the official `SortBags` and `SortBankBags` global functions, as _Wildpants_ looks for these methods before using its internal sorting algorithm. This also has the advantage that your addon does not need to be aware of Wildpant's existence.
 
 ````lua
 function SortBags()
