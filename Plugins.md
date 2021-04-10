@@ -4,7 +4,7 @@ Game version between parenthesis.
 
 ## Bagnon
 #### Addon Support
-* [Bagnon Currencies](https://www.curseforge.com/wow/addons/bagnon-currencies) (7.3.0) - allows you to track currencies on any window 
+* [Bagnon Currencies](https://www.curseforge.com/wow/addons/bagnon-currencies) (9.0.5) - allows you to track currencies on any window 
 * [Bagnon Facade](https://www.curseforge.com/wow/addons/bagnon-facade) (8.3.0) - allows you to choose between different themes
 * [Bagnon Scrap](https://www.curseforge.com/wow/addons/bagnon-scrap) (8.3.0) - marks _Scrap_ items and adds a _Scrap_ ruleset
 * [Bagnon SyLevel](https://www.curseforge.com/wow/addons/bagnon_sylevel) (6.2.3) - displays item levels on item slots
