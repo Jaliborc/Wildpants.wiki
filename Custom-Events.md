@@ -54,7 +54,7 @@ ELEMENT_RESIZED | _itemFrame_, _currencyTracker_ | _frame_ | The dimentions of a
 
 :bulb: `FILTERS_CHANGED` is a generalization of the `QUALITY_CHANGED`, `RULE_CHANGED`, `SUBRULE_CHANGED` and `BAG_TOGGLED` events. If you fire any of these events, you should also fire `FILTERS_CHANGED`.
 
-Frame messages are implemented as a global message prefixed by the ID of the frame in question. Thus, you can still access these events in a 3rd party mod. For example:
+Frame messages are implemented as a global message prefixed by the ID of the frame in question (result ain't pretty, but efficient). Thus, you can still access these events in a 3rd party mod. For example:
 
     Bagnon.RegisterMessage('MyAddon', 'inventoryPLAYER_CHANGED', myCallback)
     AceEvent.RegisterMessage('MyAddon', 'BagnoninventoryPLAYER_CHANGED', myCallback)
