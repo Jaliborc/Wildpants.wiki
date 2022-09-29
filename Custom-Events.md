@@ -56,7 +56,7 @@ ELEMENT_RESIZED | _itemFrame_, _currencyTracker_ | _frame_ | The dimentions of a
 
 Frame messages are implemented as a global message prefixed by the ID of the frame in question (result ain't pretty, but efficient). Thus, you can still access these events in a 3rd party mod. For example:
 
-    Bagnon.RegisterMessage('MyAddon', 'inventoryPLAYER_CHANGED', myCallback)
+    Bagnon.RegisterSignal('MyAddon', 'inventoryPLAYER_CHANGED', myCallback)
     AceEvent.RegisterMessage('MyAddon', 'BagnoninventoryPLAYER_CHANGED', myCallback)
 
 Would register a callback to be fired when a different character in the Bagnon inventory frame is selected.
