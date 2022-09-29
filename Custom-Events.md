@@ -50,7 +50,7 @@ SUBRULE_CHANGED (_ruleID_) | _bottomTab_ | _bottomTab_ | The subrule selected ha
 BAG_TOGGLED (_bagID_) | _bag_ | | A bag visibility has been toggled
 BAG_FRAME_TOGGLED | _bagToggle_ | _bagFrame_, _frame_ | The _bagFrame_ visibility has been toggled
 FOCUS_BAG (_bagID_) | _bag_ | _item_ | The items in the given bag slot should be highlighted. _bagID_ is ´nil´ if none should
-ELEMENT_RESIZED | _itemFrame_ | _frame_ | The dimentions of a component of the frame has changed
+ELEMENT_RESIZED | _itemFrame_, _currencyTracker_ | _frame_ | The dimentions of a component of the frame has changed
 
 :bulb: `FILTERS_CHANGED` is a generalization of the `QUALITY_CHANGED`, `RULE_CHANGED`, `SUBRULE_CHANGED` and `BAG_TOGGLED` events. If you fire any of these events, you should also fire `FILTERS_CHANGED`.
 
