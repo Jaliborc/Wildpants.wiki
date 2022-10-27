@@ -4,9 +4,9 @@ Game version between parenthesis.
 
 ## Bagnon
 #### Addon Support
-* [Bagnon Masque](https://www.curseforge.com/wow/addons/bagnon-facade) (8.3.0) - allows you to choose between different themes
-* [Bagnon Scrap](https://www.curseforge.com/wow/addons/bagnon-scrap) (8.3.0) - marks _Scrap_ items and adds a _Scrap_ ruleset
-* [Bagnon SyLevel](https://www.curseforge.com/wow/addons/bagnon_sylevel) (6.2.3) - displays item levels on item slots
+* [Bagnon Masque](https://www.curseforge.com/wow/addons/bagnon-facade) (10.0.0) - allows you to choose between different themes
+* [Bagnon Scrap](https://www.curseforge.com/wow/addons/bagnon-scrap) (10.0.0) - marks _Scrap_ items and adds a _Scrap_ ruleset
+* [Bagnon ItemLevel](https://www.curseforge.com/wow/addons/bagnon-itemlevel) (10.0.0) - displays item levels on item slots
 * ~~[Bagnon Caerdon Wardrobe](https://www.curseforge.com/wow/addons/caerdon-wardrobe-bagnon)~~ - marks items according to _Caerdon_
 
 #### Additional Features
